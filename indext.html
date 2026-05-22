@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Special Surprise</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Intro Screen -->
+
+<div id="introScreen" class="screen">
+
+  <div class="introGlow"></div>
+
+  <h1 class="cinematicText">
+    Hey You ✨
+  </h1>
+
+  <p class="cinematicSub">
+    I Made Something Special For You 💛
+  </p>
+
+</div>
+
+<!-- Loader Screen -->
+
+<div id="loaderScreen" class="screen hidden">
+
+  <h1 class="loaderText">
+    Something Special is Loading... ✨
+  </h1>
+
+</div>
+
+<!-- Message Screen -->
+
+<div id="messageScreen" class="screen hidden">
+
+  <div class="stars"></div>
+
+  <div class="envelopeContainer">
+
+    <div class="envelope" id="openBtn">
+
+      <div class="letter">
+        💌
+      </div>
+
+    </div>
+
+    <p class="tapText">
+      Tap To Open Letter ✨
+    </p>
+
+  </div>
+
+  <div id="messageBox" class="hidden">
+
+    <div class="card">
+
+      <h2>For Someone Special ✨</h2>
+
+      <p>
+        Happiest Birthday to the most beautiful soul 💛
+        <br><br>
+
+        I hope your smile never fades and your life
+        becomes full of happiness, success and love ✨
+        <br><br>
+
+        You deserve every beautiful thing in this world 🌸
+        <br><br>
+
+        Thank you for existing 💫
+      </p>
+
+      <button id="memoryBtn">
+        See Memories 📸
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Memory Screen -->
+
+<div id="memoryScreen" class="screen hidden">
+
+  <h1 class="memoryHeading">
+    Our Memories ✨
+  </h1>
+
+  <div class="swiper">
+
+    <button class="nav prev">❮</button>
+
+    <img src="img1.jpeg" class="memoryImg active">
+    <img src="img2.jpeg" class="memoryImg">
+    <img src="img3.jpeg" class="memoryImg">
+    <img src="img4.jpeg" class="memoryImg">
+    <img src="img5.jpeg" class="memoryImg">
+
+    <button class="nav next">❯</button>
+
+  </div>
+
+</div>
+
+<audio autoplay loop>
+  <source src="audi.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
